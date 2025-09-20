@@ -1,0 +1,237 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    font-size: 18px;
+    background-color: #1f4e79;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 100px;
+    margin-right: auto;
+}
+
+.navi {
+    display: flex;
+    gap: 10px;
+}
+
+.navitem {
+    display: flex;
+    margin-right: 20px;
+}
+
+.navitem a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.something {
+    position: relative;
+    background-image: url("https://www.urc-chs.com/wp-content/uploads/urc-project-renewhealth.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 64vh;
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 4px rgba(57, 124, 224, 0.725);
+    text-align: left;
+    padding: 100px 50px;
+}
+.referencephoto {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+.referencephoto a {
+    text-decoration: none;
+    color: black;
+}
+.something .title {
+    font-size: 70px;
+    margin: 0;
+    font-weight: bold;
+    background-color: #1f4e7963;
+}
+
+.subtitle {
+    font-size: 24px;
+    margin-top: 10px;
+    font-weight: bold;
+    background-color: #1f4e7963;
+}
+
+.WELCOME {
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0;
+    justify-content: center;
+}
+
+.topic-title {
+    text-align: center;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+table {
+    border: 2px solid black;
+    border-collapse: collapse;
+    width: 95%;       
+    max-width: 1200px; 
+    margin: 20px auto; 
+    margin-left: 10px;
+}
+
+th,
+td {
+    border: 2px solid black;
+    text-align: center;
+    padding: 15px;
+    min-width: 120px; 
+}
+
+.intro {
+    text-align: center;
+
+    padding: 0px;
+    margin-bottom: 40px;
+    margin: 0;
+}
+
+.intro p {
+    margin-bottom: 0;
+    padding: 10px 50px;
+    margin-top: 0;
+}
+
+
+.learnmore {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #3046f1;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 40px;
+    width: 200px;
+}
+
+.learn {
+    display: flex;
+    justify-content: center;
+}
+
+.footer {
+    background-color: hwb(209 12% 53%);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.paragraphs {
+    display: flex;
+    gap: 40px;
+    margin: 40px auto;
+    padding: 0 60px;
+    color: black;
+    text-align: justify;
+}
+.title-references {
+    margin-left: 26px;
+    margin-bottom: 3px;
+}
+
+.references {
+    margin-bottom: 26px;
+    margin-top: 2px;
+}
+.references a { 
+    text-decoration: none;
+    color: black;
+}
+.titles {
+    display: flex;
+    margin-top: 10px;
+}
+.about-title {
+    display: flex;
+    margin-left: auto;
+    margin-right: 244px;
+    text-align: center;
+}
+
+.about-content {
+    display: flex;
+    text-align: center;
+}
+
+.class-schedule {
+    text-align: center;
+    margin-left: 330px;
+}
+
+.aboutme-text {
+    margin-bottom: auto;
+    justify-content: center;
+    text-align: center;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.labels {
+    display: flex;
+    color: rgb(0, 51, 102);
+    justify-content: center;
+    text-align: center;
+    font-weight: bold;
+    margin-right: 20px;
+    margin-left: 40px;
+    gap: 40px;
+
+}
+
+.statistics img {
+    width: 390px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.366);
+}
+
+.statistics {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.randomimage img {
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    margin-left: 150px;
+    margin-right: auto;
+    max-width: 100%;     
+    width: 350px;       
+    height: 300px;
+    max-height: 100%;
+}
+.randomimage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
